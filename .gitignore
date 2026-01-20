@@ -50,7 +50,5 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Local development
-test_api_key.py
-quick_test.py
-demo.py
+# Local development files
+*.pyc

@@ -50,7 +50,7 @@ class Post(BaseModel):
     class Config:
         json_schema_extra = {
             "example": {
-                "content": "Just shipped a new AI feature that analyzes code quality in real-time! What do you think? 🚀",
+                "content": "Just shipped a new AI feature that analyzes code quality in real-time. What do you think?",
                 "media_type": "image",
                 "is_thread": False,
             }

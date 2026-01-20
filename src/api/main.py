@@ -155,7 +155,7 @@ class PostInput(BaseModel):
     class Config:
         json_schema_extra = {
             "example": {
-                "content": "Just launched a new AI tool that analyzes code quality! What do you think? 🚀",
+                "content": "Just launched a new AI tool that analyzes code quality. What do you think?",
                 "media_type": "image",
                 "is_thread": False,
             }
